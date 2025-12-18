@@ -1,0 +1,12 @@
+file dump mysql tidak akan tersimpan di server
+nama file dikirim dengan "database.sql.gz"
+default backup per jam 01.00 wib
+
+  - perintah /aturbackup <menit> <jam> untuk mengatur jadwal backup baru
+   contoh: /aturbackup 30 02  -> backup setiap hari jam 02.30 wib
+
+  - perintah /cekjadwal untuk melihat jadwal backup yang sudah diatur
+  - perintah /backupsekarang untuk memulai backup database sekarang juga
+  - perintah /status untuk melihat status bot dan status database
+  - hanya admin yang bisa mengakses bot ini
+  
